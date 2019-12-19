@@ -1,0 +1,1 @@
+Bienvenidos a todos los Integrantes de la red latinoamericana de funcionarios de institutos de estadísticas de la región.
